@@ -1,0 +1,147 @@
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\bin\Release\App.config
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.exe.config
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.exe.manifest
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.application
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.exe
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.pdb
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\bin\Release\Newtonsoft.Json.dll
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\bin\Release\Newtonsoft.Json.xml
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddService.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddStudent.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddTeacher.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AssociateService.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Edits.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.EnterMarkss.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.feesda.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.FeesStructures.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.LoginDialog.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.MainInterface.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageServices.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageStudents.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageTeacher.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageUsers.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Properties.Resources.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Selection.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Services.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.StudentAt.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Studentsdetailedlist.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.TeacherDetailedAttendance.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.TeachersAttendance.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.WelcomeScreen.resources
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.GenerateResource.cache
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.CoreCompileInputs.cache
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.exe.manifest
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.application
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.CopyComplete
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.exe
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.pdb
+C:\Users\pushparaj\source\repos\SchoolManagementApplciation\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csprojAssemblyReference.cache
+C:\Users\ICT FAMILY\Documents\Lewis\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.AssemblyReference.cache
+C:\Users\ICT FAMILY\Documents\Lewis\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.SuggestedBindingRedirects.cache
+C:\Users\ICT FAMILY\Documents\Lewis\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.exe
+C:\Users\ICT FAMILY\Documents\Lewis\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.pdb
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.AssemblyReference.cache
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.SuggestedBindingRedirects.cache
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddService.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddStudent.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddTeacher.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AssociateService.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Edits.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.EnterMarkss.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.feesda.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.FeesStructures.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.LoginDialog.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.MainInterface.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageServices.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageStudents.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageTeacher.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageUsers.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Properties.Resources.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Selection.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Services.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.StudentAt.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Studentsdetailedlist.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.TeacherDetailedAttendance.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.TeachersAttendance.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.WelcomeScreen.resources
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.GenerateResource.cache
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.CoreCompileInputs.cache
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.exe
+\\LEWIS\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.pdb
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.AssemblyReference.cache
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.SuggestedBindingRedirects.cache
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddService.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddStudent.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddTeacher.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AssociateService.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Edits.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.EnterMarkss.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.feesda.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.FeesStructures.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.LoginDialog.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.MainInterface.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageServices.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageStudents.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageTeacher.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageUsers.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Properties.Resources.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Selection.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Services.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.StudentAt.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Studentsdetailedlist.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.TeacherDetailedAttendance.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.TeachersAttendance.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.WelcomeScreen.resources
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.GenerateResource.cache
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.CoreCompileInputs.cache
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.exe
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.pdb
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\bin\Release\App.config
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.exe.config
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.exe.manifest
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.application
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.exe
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.pdb
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\bin\Release\Newtonsoft.Json.dll
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\bin\Release\Newtonsoft.Json.xml
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.exe.manifest
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.application
+C:\Users\Public\Documents\school-management-application-c-sharp-master\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.CopyComplete
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\bin\Release\App.config
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.exe.config
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.exe.manifest
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.application
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.exe
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\bin\Release\SchoolManagementApplciation.pdb
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\bin\Release\Newtonsoft.Json.dll
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\bin\Release\Newtonsoft.Json.xml
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.AssemblyReference.cache
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddService.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddStudent.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AddTeacher.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.AssociateService.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Edits.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.EnterMarkss.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.feesda.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.FeesStructures.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.LoginDialog.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.MainInterface.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageServices.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageStudents.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageTeacher.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.ManageUsers.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Properties.Resources.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Selection.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Services.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.StudentAt.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.Studentsdetailedlist.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.TeacherDetailedAttendance.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.TeachersAttendance.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.WelcomeScreen.resources
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.GenerateResource.cache
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.csproj.CoreCompileInputs.cache
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.exe.manifest
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.application
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolMa.71CE609E.Up2Date
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.exe
+C:\Users\flamm\code\Lewis Ng'ang'a  Module 3 SchoolProject\Lewis Ng'ang'a  Module 3 SchoolProject\Source Code\school-management-application\SchoolManagementApplciation\obj\Release\SchoolManagementApplciation.pdb
